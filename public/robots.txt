@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chat-7n0.pages.dev/sitemap.xml
